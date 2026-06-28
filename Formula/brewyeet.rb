@@ -1,8 +1,8 @@
 class Brewyeet < Formula
   desc "One command to update, clean, and health-check your Homebrew installation"
   homepage "https://github.com/humantorch/brewyeet"
-  url "https://github.com/humantorch/brewyeet/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "160dfd8adde111307fe919c31847f014d71e06530d998cb67dd5f987a8f45e0f"
+  url "https://github.com/humantorch/brewyeet/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "c3658fd99f5796bcf5cac81293a898b51ae676d85385f91d9ec97c78984e0b2c"
   license "MIT"
 
   def install
